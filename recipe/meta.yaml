@@ -27,7 +27,7 @@ requirements:
     - numpy
     - geopandas
     - shapely
-    - pyarrow
+    - pyarrow >=20
 
 test:
   imports:
