@@ -1,6 +1,6 @@
 {% set name = "sliderule" %}
-{% set version = "5.9.1" %}
-{% set sha256 = "01592006eb2b6e6196ac557024f8b1ce2106e77f645db739bf43c35ee3e91b0c" %}
+{% set version = "5.10.0" %}
+{% set sha256 = "3629b725a814b2b6d48ff3d596006cc6d7b647321e2397955ed93222e285ab85" %}
 
 package:
   name: {{ name|lower }}
